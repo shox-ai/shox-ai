@@ -2,62 +2,81 @@
 
 <img src="header.svg" width="100%" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Salom%2C+men+Shoxjahon+%F0%9F%91%8B;Web+va+o%27yin+dasturchisi+%F0%9F%8E%AE;Sun%27iy+intellektni+o%27rganyapman+%F0%9F%A4%96;Kosmik+loyihalar+yarataman+%F0%9F%9A%80" alt="typing" />
-
-<img src="https://komarev.com/ghpvc/?username=shox-ai&color=blueviolet&style=for-the-badge&label=PROFIL+KO%27RISHLAR" alt="views" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient" width="100%" alt="divider" />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&height=50&lines=%F0%9F%8C%8C+Men+haqimda" alt="about" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=FFFFFF&center=true&vCenter=true&width=700&height=40&lines=Brauzerda+3D+o%27yinlar+yasayman+(Three.js)+%F0%9F%8E%AE;Web+saytlar+va+onlayn+vositalar+yarataman+%F0%9F%8C%90;Sun%27iy+intellekt+bilan+ishlashni+o%27rganyapman+%F0%9F%A4%96;Maqsadim%3A+professional+dasturchi+bo%27lish+%F0%9F%8E%AF" alt="about lines" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient" width="100%" alt="divider" />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&height=50&lines=%F0%9F%9A%80+Loyihalarim" alt="projects" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=00F7FF&center=true&vCenter=true&width=700&height=40&lines=Apex+Racing+%E2%80%94+3D+poyga+o%27yini+%F0%9F%8F%8E%EF%B8%8F;Cosmic+Odyssey+%E2%80%94+kosmik+sayohat+o%27yini+%F0%9F%AA%90;Tashkent+Life+%E2%80%94+ochiq+dunyo+o%27yini+%F0%9F%9A%95;ToolBox+%E2%80%94+onlayn+vositalar+platformasi+%F0%9F%A7%B0" alt="project lines" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient" width="100%" alt="divider" />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&height=50&lines=%F0%9F%9B%A0%EF%B8%8F+Texnologiyalar" alt="tech" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=00F7FF&center=true&vCenter=true&width=650&lines=3D+o%27yinlar+va+web+saytlar;Onlayn+vositalar+platformasi;Sun%27iy+intellektni+o%27rganyapman" alt="Typing SVG" />
 
 <p>
+<a href="https://www.instagram.com/shox_codeing/"><img src="https://img.shields.io/badge/Instagram-shox__codeing-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://github.com/shox-ai"><img src="https://img.shields.io/badge/GitHub-shox--ai-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=shox-ai&style=for-the-badge&color=7c3aed&label=PROFIL+KO%27RISHLAR" />
+<img src="https://img.shields.io/github/followers/shox-ai?style=for-the-badge&logo=github&color=7c3aed&labelColor=1e1b4b&label=OBUNACHILAR" />
+
+</div>
+
+---
+
+<div align="center">
+
+Brauzerda o'ynaladigan 3D o'yinlar, web saytlar va onlayn vositalar yarataman.
+Sun'iy intellekt bilan ishlashni o'rganyapman. Maqsadim: professional dasturchi bo'lish.
+
+</div>
+
+## 🛠 Texnologiyalar
+
+<div align="center">
+
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" />
-</p>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient" width="100%" alt="divider" />
+## 🌌 Kosmik faollik
 
 <div align="center">
 
+<img src="space.svg" width="100%" alt="Kosmik animatsiya" />
+
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient" width="100%" alt="divider" />
+## 💼 Nimalar yarataman
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&height=50&lines=%F0%9F%93%AB+Bog%27lanish" alt="contact" />
-
-<a href="https://www.instagram.com/shox_codeing/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+| | |
+| :--- | :--- |
+| 🎮 **3D o'yinlar** | Brauzerda o'ynaladigan poyga, kosmos va ochiq dunyo o'yinlari |
+| 🌐 **Web saytlar** | Do'konlar, landing sahifalar va onlayn platformalar |
+| 🧰 **Onlayn vositalar** | QR, PDF, rasm siqish va boshqa foydali asboblar |
+| 🤖 **AI bilan ishlash** | Sun'iy intellekt yordamida loyihalar yaratish |
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:24243e,50:302b63,100:0f0c29&section=footer&animation=twinkling" width="100%" alt="footer" />
+## 🚀 Loyihalarim
+
+<div align="center">
+
+| Loyiha | Tavsif |
+| :--- | :--- |
+| 🏎️ **Apex Racing** | Brauzerdagi 3D poyga o'yini |
+| 🪐 **Cosmic Odyssey** | Kosmik sayohat o'yini |
+| 🚕 **Tashkent Life** | Toshkent shahrida ochiq dunyo o'yini |
+| 🧰 **ToolBox** | Onlayn vositalar platformasi |
+
+</div>
+
+<div align="center">
+
+### Bog'lanish uchun
+
+<a href="https://www.instagram.com/shox_codeing/"><img src="https://img.shields.io/badge/Instagram-Yozish-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
+
+</div>
