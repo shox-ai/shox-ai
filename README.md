@@ -48,10 +48,6 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&height=50&lines=%F0%9F%93%8A+Faolligim" alt="activity" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shox-ai&bg_color=0f0c29&color=00f7ff&line=a78bfa&point=ffffff&area=true&hide_border=true" width="100%" alt="activity graph" />
-
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient" width="100%" alt="divider" />
