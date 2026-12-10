@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0c29"/>
+      <stop offset="50%" stop-color="#302b63"/>
+      <stop offset="100%" stop-color="#24243e"/>
+    </linearGradient>
+    <style>
+      .s { fill: #ffffff; animation: tw 2.5s ease-in-out infinite; }
+      .d1 { animation-delay: 0s; }
+      .d2 { animation-delay: 0.6s; }
+      .d3 { animation-delay: 1.2s; }
+      .d4 { animation-delay: 1.8s; }
+      @keyframes tw { 0%,100% { opacity: 0.15; } 50% { opacity: 1; } }
+      .name { font: 700 64px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .sub { font: 400 22px 'Segoe UI', Arial, sans-serif; fill: #00f7ff; }
+    </style>
+  </defs>
+  <rect width="1000" height="260" fill="url(#bg)"/>
+  <circle class="s d1" cx="60" cy="40" r="2"/>
+  <circle class="s d2" cx="150" cy="190" r="1.5"/>
+  <circle class="s d3" cx="230" cy="70" r="2.5"/>
+  <circle class="s d4" cx="320" cy="220" r="2"/>
+  <circle class="s d2" cx="400" cy="35" r="1.5"/>
+  <circle class="s d1" cx="480" cy="210" r="2"/>
+  <circle class="s d3" cx="560" cy="50" r="2.5"/>
+  <circle class="s d4" cx="640" cy="200" r="1.5"/>
+  <circle class="s d1" cx="720" cy="75" r="2"/>
+  <circle class="s d2" cx="800" cy="225" r="2.5"/>
+  <circle class="s d3" cx="880" cy="45" r="2"/>
+  <circle class="s d4" cx="950" cy="170" r="1.5"/>
+  <circle class="s d2" cx="100" cy="120" r="1.5"/>
+  <circle class="s d4" cx="900" cy="115" r="2"/>
+  <circle class="s d1" cx="500" cy="130" r="1.5"/>
+  <text class="name" x="500" y="125" text-anchor="middle">Shoxjahon</text>
+  <text class="sub" x="500" y="170" text-anchor="middle">Web &amp; Game Developer | AI Enthusiast</text>
+</svg>
